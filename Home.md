@@ -1,5 +1,5 @@
 Welcome to the AutoCoder wiki!
-This is an update to the AutoCoder V241001 (using web-search, chromadb and classifiers for liquid-neural-network-like computations of LLMs)
+This is an update to the AutoCoder V241001 (using web-search, chromadb and classifiers for liquid-neural-network-like computations of LLMs or semi-liquid neural network runnings- SELI NEORAD for short)
 
 Chat with ChatGPT:
 From the log information you provided, we can deduce several key points about the execution of the script:
